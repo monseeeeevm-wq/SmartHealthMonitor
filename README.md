@@ -159,4 +159,4 @@ WearListenerService (App)
 
 ## Autor
 
-Princes Rocio Guerrero Sánchez — UTNG — princesgro@utng.edu.mx
+Medrano Hernández Vanesa Monserrat - monseeeeevm@gmail.com
